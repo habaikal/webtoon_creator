@@ -1,0 +1,5 @@
+{
+  "name": "AI Webtoon Creator Pro",
+  "description": "An advanced web application that allows users to create 4-panel webtoons by providing a theme. It leverages Google's Gemini API to generate scripts and panel images, featuring a sleek, dark-themed, and responsive interface.",
+  "requestFramePermissions": []
+}
